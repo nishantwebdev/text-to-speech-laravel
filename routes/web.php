@@ -14,3 +14,7 @@ Route::get('/translation', function () {
 Route::get('/history', function () {
     return Inertia::render('TranslationHistory');
 })->name('history');
+
+Route::get('/frontend-test', function () {
+    return Inertia::render('FrontendTest');
+})->name('frontend.test');
